@@ -1,0 +1,14 @@
+__pycache__/
+.venv/
+*.pyc
+*.stl
+*.STL
+*.step
+*.STEP
+*.stp
+*.3mf
+*.gcode
+*.log
+demo/
+result/
+check/

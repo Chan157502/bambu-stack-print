@@ -1,0 +1,4 @@
+interface:
+  display_name: "拓竹智能堆叠打印"
+  short_description: "将 STEP 零件规划成一盘，生成单喷头断点或双喷头隔离层并复切验证"
+  default_prompt: "用 $bambu-stack-print 把这些零件排到拓竹的一盘里，先确认机型和打印板，再打开切片预览。"
